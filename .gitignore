@@ -1,0 +1,7 @@
+raw_staging/
+dist/
+*.duckdb
+*.gpkg
+venv/
+.DS_Store
+__pycache__/

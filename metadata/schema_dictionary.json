@@ -1,0 +1,3656 @@
+{
+  "infra_transmission_lines": [
+    {
+      "column_name": "OBJECTID",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "name",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "operator",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "circuits",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "cables",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "TYPE",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "OWNER",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "VOLTAGE",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "VOLT_CLASS",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "SUB_1",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "SUB_2",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "Shape__Length",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "area_m2_3814",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "length_m_3814",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "source_project",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_path",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sha256",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "authority_source",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "temporal_vintage",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "grounding_tier",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "crs_original",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "ingested_at",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "geom",
+      "column_type": "GEOMETRY"
+    }
+  ],
+  "infra_substations": [
+    {
+      "column_name": "OBJECTID",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "id",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "name",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "name_en",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "substation",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "constructi",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "ref",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "operator",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "wd_operato",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "voltages",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "max_voltag",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "frequency",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "start_date",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "Shape__Area",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "Shape__Length",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "area_m2_3814",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "length_m_3814",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "source_project",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_path",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sha256",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "authority_source",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "temporal_vintage",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "grounding_tier",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "crs_original",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "ingested_at",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "geom",
+      "column_type": "GEOMETRY"
+    }
+  ],
+  "infra_gas_pipelines": [
+    {
+      "column_name": "TYPEPIPE",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "Operator",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "Status",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "Shape_Leng",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "Shape__Length",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "area_m2_3814",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "length_m_3814",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "source_project",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_path",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sha256",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "authority_source",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "temporal_vintage",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "grounding_tier",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "crs_original",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "ingested_at",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "geom",
+      "column_type": "GEOMETRY"
+    }
+  ],
+  "energy_datacenters": [
+    {
+      "column_name": "id",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "name",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "operator",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "owner",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "county",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "city",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "lat",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "lng",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "status",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "stage",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "yearOperational",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "investmentUsd",
+      "column_type": "BIGINT"
+    },
+    {
+      "column_name": "investmentFormatted",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "capacityMw",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "capacityFormatted",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "squareFootage",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "utilityProvider",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "utilityType",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "powerSource",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "gridInterconnection",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "coolingType",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "waterSource",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "waterImpactRating",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "nearestProtectedArea",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "proximityToProtectedLandMiles",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "climateRiskScore",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "communityControversy",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "communitySentiment",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "legislationOrIncentives",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "jobsCreated",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "description",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sources",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "primaryCitation",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "primaryCitationUrl",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "primaryCitationPublisher",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "docketOrId",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "proximityAnalysis",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "area_m2_3814",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "length_m_3814",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "source_project",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_path",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sha256",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "authority_source",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "temporal_vintage",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "grounding_tier",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "crs_original",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "ingested_at",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "geom",
+      "column_type": "GEOMETRY"
+    }
+  ],
+  "geology_salt_domes": [
+    {
+      "column_name": "domeId",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "domeName",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "county",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "constructionModel",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "latitude",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "longitude",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "nearestCities",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "area_m2_3814",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "length_m_3814",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "source_project",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_path",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sha256",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "authority_source",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "temporal_vintage",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "grounding_tier",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "crs_original",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "ingested_at",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "geom",
+      "column_type": "GEOMETRY"
+    }
+  ],
+  "energy_nuclear_facilities": [
+    {
+      "column_name": "id",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "name",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "short_name",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "state",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "state_name",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "location",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "lat",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "lng",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "units",
+      "column_type": "BIGINT"
+    },
+    {
+      "column_name": "reactor_type",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "net_capacity_mwe",
+      "column_type": "BIGINT"
+    },
+    {
+      "column_name": "operator",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "nrc_link",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "notes",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "area_m2_3814",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "length_m_3814",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "source_project",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_path",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sha256",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "authority_source",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "temporal_vintage",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "grounding_tier",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "crs_original",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "ingested_at",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "geom",
+      "column_type": "GEOMETRY"
+    }
+  ],
+  "geology_exploration_fields": [
+    {
+      "column_name": "FieldNum",
+      "column_type": "BIGINT"
+    },
+    {
+      "column_name": "FieldName",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "FieldArea",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "WellCntLL",
+      "column_type": "BIGINT"
+    },
+    {
+      "column_name": "area_m2_3814",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "length_m_3814",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "source_project",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_path",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sha256",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "authority_source",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "temporal_vintage",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "grounding_tier",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "crs_original",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "ingested_at",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "geom",
+      "column_type": "GEOMETRY"
+    }
+  ],
+  "geology_wells": [
+    {
+      "column_name": "PKey",
+      "column_type": "BIGINT"
+    },
+    {
+      "column_name": "API",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "type",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "typedesc",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "status",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "statdesc",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "ty_st",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "FieldName",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "CountyName",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "DispName",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "Descript",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "PermitDate",
+      "column_type": "TIMESTAMP WITH TIME ZONE"
+    },
+    {
+      "column_name": "TD",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "area_m2_3814",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "length_m_3814",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "source_project",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_path",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sha256",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "authority_source",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "temporal_vintage",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "grounding_tier",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "crs_original",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "ingested_at",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "geom",
+      "column_type": "GEOMETRY"
+    }
+  ],
+  "geology_claiborne_wells_kml": [
+    {
+      "column_name": "Name",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "Description",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "kml_layer",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "area_m2_3814",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "length_m_3814",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "source_project",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_path",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sha256",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "authority_source",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "temporal_vintage",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "grounding_tier",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "crs_original",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "ingested_at",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "geom",
+      "column_type": "GEOMETRY"
+    }
+  ],
+  "infra_port_claiborne": [
+    {
+      "column_name": "Name",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "Description",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "kml_layer",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "area_m2_3814",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "length_m_3814",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "source_project",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_path",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sha256",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "authority_source",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "temporal_vintage",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "grounding_tier",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "crs_original",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "ingested_at",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "geom",
+      "column_type": "GEOMETRY"
+    }
+  ],
+  "weather_fern_states_counties": [
+    {
+      "column_name": "id",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "type",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "state_code",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "name",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "population",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "outage_weight",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "severity",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "voltage",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "color",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "area_m2_3814",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "length_m_3814",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "source_project",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_path",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sha256",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "authority_source",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "temporal_vintage",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "grounding_tier",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "crs_original",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "ingested_at",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "geom",
+      "column_type": "GEOMETRY"
+    }
+  ],
+  "weather_fern_mapped": [
+    {
+      "column_name": "id",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "name",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "capital",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "ice_inches",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "meters",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "source",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sourceName",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "time",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "shortTime",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "pillDate",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "dayKey",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sector",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "utility_name",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "state",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "day",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "headquarters",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "timestamp",
+      "column_type": "TIMESTAMP WITH TIME ZONE"
+    },
+    {
+      "column_name": "pct_restored",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "title",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "location",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "meters_served",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "peak_outages",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "freeze_hours",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "outages_active",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "peak_outage_percentage",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "observed_ice_accretion_inches",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "region",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "system_type",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "damage_summary",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "restoration_trajectory_pct",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "tracked_meters_total",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "max_observed_ice_inches",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "mutual_aid_category",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "restoration_curve_pct",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "active_outages_trajectory",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "operational_notes",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "_record_id",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "type",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "damage",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "ice_accretion_range",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "impact",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "zoom",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "severity",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "event",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "action",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "outages",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "waterFailures",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "subFreezingHours",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "iconTemp",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "iconPrecip",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "iconIce",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "forecastBadge",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "temp",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "lowTemp",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "stoplights",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "regionalStatus",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "details",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "_source_file",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "wf1",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "wf2",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "wf3",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "precipitation",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "precipAccum",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "iceAccretion",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "iceRisk",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "area_m2_3814",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "length_m_3814",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "source_project",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_path",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sha256",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "authority_source",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "temporal_vintage",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "grounding_tier",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "crs_original",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "ingested_at",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "geom",
+      "column_type": "GEOMETRY"
+    }
+  ],
+  "weather_fern_outages_kml": [
+    {
+      "column_name": "Name",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "Description",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "kml_layer",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "area_m2_3814",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "length_m_3814",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "source_project",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_path",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sha256",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "authority_source",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "temporal_vintage",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "grounding_tier",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "crs_original",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "ingested_at",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "geom",
+      "column_type": "GEOMETRY"
+    }
+  ],
+  "weather_fern_outage_timeline": [
+    {
+      "column_name": "name",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "ice_inches",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "meters",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "state",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "day",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "timestamp",
+      "column_type": "TIMESTAMP WITH TIME ZONE"
+    },
+    {
+      "column_name": "pct_restored",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "peak_outages",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "freeze_hours",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "outages_active",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "type",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "damage",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "ice_accretion_range",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "impact",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "area_m2_3814",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "length_m_3814",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "source_project",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_path",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sha256",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "authority_source",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "temporal_vintage",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "grounding_tier",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "crs_original",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "ingested_at",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "geom",
+      "column_type": "GEOMETRY"
+    }
+  ],
+  "benchmark_oim_substations": [
+    {
+      "column_name": "OBJECTID",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "id",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "name",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "name_en",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "substation",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "constructi",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "ref",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "operator",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "wd_operato",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "voltages",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "max_voltag",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "frequency",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "start_date",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "Shape__Area",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "Shape__Length",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "area_m2_3814",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "length_m_3814",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "source_project",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_path",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sha256",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "authority_source",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "temporal_vintage",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "grounding_tier",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "crs_original",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "ingested_at",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "geom",
+      "column_type": "GEOMETRY"
+    }
+  ],
+  "benchmark_oim_transmission_lines": [
+    {
+      "column_name": "OBJECTID",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "name",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "operator",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "circuits",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "cables",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "TYPE",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "OWNER",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "VOLTAGE",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "VOLT_CLASS",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "SUB_1",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "SUB_2",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "Shape__Length",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "area_m2_3814",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "length_m_3814",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "source_project",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_path",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sha256",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "authority_source",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "temporal_vintage",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "grounding_tier",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "crs_original",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "ingested_at",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "geom",
+      "column_type": "GEOMETRY"
+    }
+  ],
+  "ref_environmental_dossiers": [
+    {
+      "column_name": "id",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "title",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "category",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "severity",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "county",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "relatedProject",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "summary",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "keyFacts",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sources",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_project",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_path",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sha256",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "crs_original",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "authority_source",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "temporal_vintage",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "grounding_tier",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "ingested_at",
+      "column_type": "VARCHAR"
+    }
+  ],
+  "ref_site_suitability_buffers": [
+    {
+      "column_name": "id",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "name",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "operator",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "county",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "city",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "lat",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "lng",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "status",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "capacityFormatted",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "investmentFormatted",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "utilityProvider",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "coolingType",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "waterImpactRating",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "nearestProtectedArea",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "description",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "category",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "categoryLabel",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "categoryColor",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "rationale",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "readinessScore",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "tappingCostTier",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "bufferAnalysis",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "bufferSummary",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "owner",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_project",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_path",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sha256",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "crs_original",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "authority_source",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "temporal_vintage",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "grounding_tier",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "ingested_at",
+      "column_type": "VARCHAR"
+    }
+  ],
+  "ref_nlic_counties": [
+    {
+      "column_name": "id",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "name",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "state",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "state_id",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "status",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "status_label",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "decision",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "coordinates",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "location_description",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "local_action",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "key_details",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "quote",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_url",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_label",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_project",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_path",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sha256",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "crs_original",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "authority_source",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "temporal_vintage",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "grounding_tier",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "ingested_at",
+      "column_type": "VARCHAR"
+    }
+  ],
+  "ref_us_states": [
+    {
+      "column_name": "type",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "id",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "properties",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "geometry",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_project",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_path",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sha256",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "crs_original",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "authority_source",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "temporal_vintage",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "grounding_tier",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "ingested_at",
+      "column_type": "VARCHAR"
+    }
+  ],
+  "ref_nlic_proposals": [
+    {
+      "column_name": "id",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "title",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "safe_filename",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "local_url",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "drive_url",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "state_key",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "state_name",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "category",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "doc_type",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "is_finalist",
+      "column_type": "BOOLEAN"
+    },
+    {
+      "column_name": "is_withdrawn",
+      "column_type": "BOOLEAN"
+    },
+    {
+      "column_name": "size_bytes",
+      "column_type": "BIGINT"
+    },
+    {
+      "column_name": "status",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "summary",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "badge",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "badge_color",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_project",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_path",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sha256",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "crs_original",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "authority_source",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "temporal_vintage",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "grounding_tier",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "ingested_at",
+      "column_type": "VARCHAR"
+    }
+  ],
+  "ref_semp_data": [
+    {
+      "column_name": "_section",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "peer_group",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "institution_agency",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "total_energy_cost_usd",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "electric_cost_usd",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "natural_gas_cost_usd",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "electricity_kwh",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "natural_gas_ccf",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "unit_cost_usd_per_kwh",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "unit_cost_usd_per_ccf",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "agency_sq_ft",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "cost_per_sq_ft_usd",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "eui_kbtu_per_sq_ft",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "meter_count",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "building_count",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "setup_record_indices",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "value",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "account_name",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "account_number",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "service_dates",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "account_status",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "accruals",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "excluded_from_audits_y_n",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "account_address",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "account_country",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "account_created_by",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "account_created_date",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "wm_account",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "cost_center_name",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "cost_center_code",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "vendor_name",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "vendor_code",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "vendor_role",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "rate_schedule",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "vendor_website",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "vendor_address",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "meter_name",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "meter_code",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "serial_number",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "meter_in_cost_avoidance",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "meter_primary_use",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "meter_status",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "acct_meter_begin_date",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "acct_meter_end_date",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "meter_created_by",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "meter_created_date",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "commodity",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "building_name",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "building_code",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "current_floor_area",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "floor_area_unit",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "floor_area_effective_date",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "building_primary_use",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "weather_station",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "weather_station_code",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "building_address",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "building_country",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "constructed_date",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "navigators_building_path",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "hvac_information",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "general_ledger_record",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sub_code_1",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "title",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "paragraphs",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "parameter_units",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "fy_2023",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "fy_2024",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "fy_2025",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "fy_2026",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "percent_change_fy25_fy26",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "functional_peer_group",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "total_square_footage",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "average_eui_kbtu_per_sq_ft",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "source_project",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_path",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sha256",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "crs_original",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "authority_source",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "temporal_vintage",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "grounding_tier",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "ingested_at",
+      "column_type": "VARCHAR"
+    }
+  ],
+  "ref_semp_setup_report": [
+    {
+      "column_name": "_section",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "value",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "account_name",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "account_number",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "service_dates",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "account_status",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "accruals",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "excluded_from_audits_y_n",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "account_address",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "account_country",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "account_created_by",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "account_created_date",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "wm_account",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "cost_center_name",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "cost_center_code",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "vendor_name",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "vendor_code",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "vendor_role",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "rate_schedule",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "vendor_website",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "vendor_address",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "meter_name",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "meter_code",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "serial_number",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "meter_in_cost_avoidance",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "meter_primary_use",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "meter_status",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "acct_meter_begin_date",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "acct_meter_end_date",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "meter_created_by",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "meter_created_date",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "commodity",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "building_name",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "building_code",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "current_floor_area",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "floor_area_unit",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "floor_area_effective_date",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "building_primary_use",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "weather_station",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "weather_station_code",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "building_address",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "building_country",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "constructed_date",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "navigators_building_path",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "hvac_information",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "general_ledger_record",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sub_code_1",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "source_project",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_path",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sha256",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "crs_original",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "authority_source",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "temporal_vintage",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "grounding_tier",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "ingested_at",
+      "column_type": "VARCHAR"
+    }
+  ],
+  "ref_semp_peer_groups": [
+    {
+      "column_name": "_section",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "peer_group",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "institution_agency",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "total_energy_cost_usd",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "electric_cost_usd",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "natural_gas_cost_usd",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "electricity_kwh",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "natural_gas_ccf",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "unit_cost_usd_per_kwh",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "unit_cost_usd_per_ccf",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "agency_sq_ft",
+      "column_type": "BIGINT"
+    },
+    {
+      "column_name": "cost_per_sq_ft_usd",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "eui_kbtu_per_sq_ft",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "meter_count",
+      "column_type": "BIGINT"
+    },
+    {
+      "column_name": "building_count",
+      "column_type": "BIGINT"
+    },
+    {
+      "column_name": "setup_record_indices",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_project",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_path",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sha256",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "crs_original",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "authority_source",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "temporal_vintage",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "grounding_tier",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "ingested_at",
+      "column_type": "VARCHAR"
+    }
+  ],
+  "ref_mda_acronyms": [
+    {
+      "column_name": "Acronym / Abbreviation",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "Full Expansion / Definition",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "Category",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "Occurrences",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "Document Count",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_project",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_path",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sha256",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "crs_original",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "authority_source",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "temporal_vintage",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "grounding_tier",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "ingested_at",
+      "column_type": "VARCHAR"
+    }
+  ],
+  "ref_mda_document_dates": [
+    {
+      "column_name": "Relative Path",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "Extracted Date",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "Status",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "Detection Method / Source",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "Original Modified Time",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "Updated File Date",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_project",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_path",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sha256",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "crs_original",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "authority_source",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "temporal_vintage",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "grounding_tier",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "ingested_at",
+      "column_type": "VARCHAR"
+    }
+  ],
+  "ref_ms_county_populations_2020": [
+    {
+      "column_name": "county_name",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "population_2020",
+      "column_type": "BIGINT"
+    },
+    {
+      "column_name": "eligibility",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_project",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_path",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sha256",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "crs_original",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "authority_source",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "temporal_vintage",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "grounding_tier",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "ingested_at",
+      "column_type": "VARCHAR"
+    }
+  ],
+  "ref_psc_dockets_index": [
+    {
+      "column_name": "docket_id",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "year",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "document_folder",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "table_count",
+      "column_type": "BIGINT"
+    },
+    {
+      "column_name": "logical_source_path",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_project",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_path",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sha256",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "crs_original",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "authority_source",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "temporal_vintage",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "grounding_tier",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "ingested_at",
+      "column_type": "VARCHAR"
+    }
+  ],
+  "archive_fern_v2_timeline": [
+    {
+      "column_name": "id",
+      "column_type": "BIGINT"
+    },
+    {
+      "column_name": "source",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sourceName",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "time",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "shortTime",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "pillDate",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "dayKey",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sector",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sectors",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "title",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "location",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "coordinates",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "region",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "zoom",
+      "column_type": "BIGINT"
+    },
+    {
+      "column_name": "severity",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "temp",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "lowTemp",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "subFreezingHours",
+      "column_type": "BIGINT"
+    },
+    {
+      "column_name": "iconTemp",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "iconPrecip",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "iconIce",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "forecastBadge",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "wf1",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "wf2",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "wf3",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "precipitation",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "precipAccum",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "iceAccretion",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "iceRisk",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "event",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "action",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "outages",
+      "column_type": "BIGINT"
+    },
+    {
+      "column_name": "waterFailures",
+      "column_type": "BIGINT"
+    },
+    {
+      "column_name": "stoplights",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "regionalStatus",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "details",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "outage_event_id",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "component_asset_id",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "outage_timestamp_start",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "restore_timestamp_end",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "hazard_wind_sustained_peak",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "hazard_wind_gust_peak",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "hazard_ice_radial_depth",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "hazard_wind_ice_vector",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "hazard_precip_hourly",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "hazard_precip_cumulative",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "hazard_soil_moisture_pct",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "hazard_flood_depth_bfe",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "hazard_temp_deviation",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "hazard_wildfire_threat_idx",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "hazard_lead_time",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "hazard_voronoi_area",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "asset_condition_index",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "asset_pole_strength_fs",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "asset_line_strength_idx",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "asset_veg_clearance_pct",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "asset_underground_ratio",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "asset_substation_freeboard",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "asset_spare_hardware_ratio",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "asset_thermal_rating_amps",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "asset_tensile_rating_lbs",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "topology_algebraic_conn",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "topology_betweenness_avg",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "topology_redundancy_idx",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "topology_shortest_path_dist",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "topology_flisr_density_pct",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "topology_microgrid_buffer",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "topology_microgrid_success_pct",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "topology_transfer_capacity",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "ops_predicted_outage_vol",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "ops_predicted_bom_count",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "ops_mobilization_velocity",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "ops_mutual_aid_latency",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "ops_scout_assessment_vel",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "ops_yard_accessibility_pct",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "ops_mutual_aid_active",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "curve_zonal_fragility_fail",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "curve_critical_thresh",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "curve_cumulative_outages",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "curve_cumulative_restores",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "curve_net_active_outages",
+      "column_type": "BIGINT"
+    },
+    {
+      "column_name": "curve_disruption_integral",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "curve_degradation_velocity",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "curve_plateau_duration",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "curve_operational_slope",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "curve_structural_slope",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "curve_resource_saturation",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "curve_smoothness_idx",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "rel_saidi",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "rel_saifi",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "rel_caidi",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "rel_cemi",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "rel_95_pct_restore_time",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "rel_eens",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "rel_normalized_eue",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "rel_energy_unreliability",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "rel_lole",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "econ_voll_rate",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "econ_direct_interrupt_cost",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "econ_macro_output_loss",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "econ_cvar_energy",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "econ_risk_spend_efficiency",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "econ_bcr",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "econ_community_resil_idx",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "econ_critical_continuity",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "cyber_physical_resil_idx",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "cyber_compromise_ratio",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "cyber_scada_latency",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "cyber_fuel_dependency",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "bes_kinetic_inertia_floor",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "bes_rocof",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "bes_frequency_nadir",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "bes_frequency_settling",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "bes_critical_clearing_time",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "bes_ibr_grid_forming_pct",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "bes_blackstart_latency",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "bes_reactive_power_margin",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "multi_joint_probability",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "multi_wind_sat_failures",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "multi_ice_wind_drag_lbf",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "multi_cascade_propagation",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "life_gas_pipeline_psi",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "life_water_hydraulic_head",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "life_cell_battery_reserve",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "life_transport_traverse_pct",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "life_emerg_fuel_autonomy",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "customers_interrupted_cnt",
+      "column_type": "BIGINT"
+    },
+    {
+      "column_name": "feeder_critical_load_flag",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "feeder_automation_status",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "substation_bus_voltage_pu",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "circuit_flisr_trip_count",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "bess_soc_current_pct",
+      "column_type": "INTEGER"
+    },
+    {
+      "column_name": "source_project",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_path",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sha256",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "crs_original",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "authority_source",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "temporal_vintage",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "grounding_tier",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "ingested_at",
+      "column_type": "VARCHAR"
+    }
+  ],
+  "archive_fern_v4_ms_weather": [
+    {
+      "column_name": "id",
+      "column_type": "BIGINT"
+    },
+    {
+      "column_name": "issued",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "category",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "title",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "condition",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_project",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_path",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sha256",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "crs_original",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "authority_source",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "temporal_vintage",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "grounding_tier",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "ingested_at",
+      "column_type": "VARCHAR"
+    }
+  ],
+  "archive_mississippi_results": [
+    {
+      "column_name": "year",
+      "column_type": "BIGINT"
+    },
+    {
+      "column_name": "lole_prob",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "eue_pct_prob",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "lcoe_avg",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "lcoe_95th",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "capex_billion",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "emissions_reduction_pct",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "solar_mw",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "wind_mw",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "bess_mw",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "ccgt_ccs_mw",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "reserve_margin",
+      "column_type": "DOUBLE"
+    },
+    {
+      "column_name": "source_project",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "source_path",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "sha256",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "crs_original",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "authority_source",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "temporal_vintage",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "grounding_tier",
+      "column_type": "VARCHAR"
+    },
+    {
+      "column_name": "ingested_at",
+      "column_type": "VARCHAR"
+    }
+  ]
+}
