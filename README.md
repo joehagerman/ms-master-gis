@@ -1,21 +1,30 @@
 # Mississippi Master GIS Dataset (`ms-master-gis`)
 
-A consolidated, provenance-tracked geospatial and energy-infrastructure repository for Mississippi, built with **GeoPackage (`EPSG:4326`)**, **DuckDB Spatial**, and **ZSTD GeoParquet**.
+A consolidated, provenance-tracked Cloud-Native Geospatial (CNG) repository for Mississippi, built with **GeoParquet 1.1 (Hilbert-sorted, `covering.bbox`, ZSTD)**, **GeoPackage (`EPSG:4326`)**, **DuckDB Spatial**, and **Static STAC 1.0.0**.
 
 ## CRS & Geometry Standards
-- **Storage CRS:** `EPSG:4326` (WGS 84) across all GeoPackage, GeoParquet, and GeoJSON layers.
+- **Storage CRS:** `EPSG:4326` (WGS 84) across all GeoParquet 1.1, GeoPackage, and GeoJSON layers.
 - **Metric Calculations:** `area_m2_3814` and `length_m_3814` computed in **`EPSG:3814` (NAD83 / Mississippi Transverse Mercator)**.
 - **Geometry Validity:** All vector geometries repaired with `shapely.make_valid` prior to export.
 
-## Grounding Tiers
-- `authoritative_primary`: Primary agency/infrastructure datasets (HIFLD, EIA, MDEQ, MS Oil & Gas Board, DOE/NRC NLIC, US Census 2020).
-- `referenced_secondary`: Secondary/subset or supporting reference datasets (OIM benchmarks, PSC docket index, MDA/SEMP reference tables).
-- `derived_calculated`: Enriched or modeled outputs (data center proximity, site suitability buffers, Winter Storm Fern timelines).
+## Cloud-Native Geospatial (CNG) & `leafmap` Quickstart
+```python
+import pandas as pd
+import duckdb
 
-## Quickstart (DuckDB & QGIS)
-```sql
-INSTALL spatial; LOAD spatial;
-SELECT * FROM read_parquet('layers/geoparquet/infra_substations.parquet') LIMIT 10;
-SELECT * FROM read_csv_auto('metadata/v_provenance_summary.csv');
+# 1. Inspect catalog
+df = pd.read_csv("catalog/datasets.tsv", sep="\t")
+
+# 2. Query GeoParquet 1.1 with DuckDB Spatial (uses covering.bbox)
+con = duckdb.connect()
+con.execute("INSTALL spatial; LOAD spatial;")
+print(con.execute("SELECT COUNT(*) FROM read_parquet('layers/geoparquet/geology_wells.parquet')").fetchone())
 ```
-In QGIS, open `dist/master_gis.gpkg` or drag-and-drop any `.geojson` / `.parquet` file from `layers/`.
+See `examples/inspect_with_leafmap.py` for full `leafmap.maplibregl` (`add_geojson`, `add_parquet`, `add_pmtiles`) usage.
+
+## Public vs. Private Separation
+Tables in `catalog_provenance` are tagged with `visibility` (`public_ok` vs. `private_internal`). Run:
+```bash
+python scripts/export_bundle.py --export-public-subset dist/public_opengeos_mirror
+```
+to generate a self-contained `public_ok`-only mirror.

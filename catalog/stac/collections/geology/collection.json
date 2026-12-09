@@ -1,0 +1,64 @@
+{
+  "type": "Collection",
+  "id": "geology",
+  "stac_version": "1.0.0",
+  "description": "Mississippi Master GIS \u2014 geology layers",
+  "license": "proprietary",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -91.635901,
+          30.15969,
+          -88.15029,
+          34.966712
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2026-01-01T00:00:00Z",
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "self",
+      "href": "./collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "../../items/geology_salt_domes.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "../../items/geology_exploration_fields.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "../../items/geology_wells.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "../../items/geology_claiborne_wells_kml.json",
+      "type": "application/geo+json"
+    }
+  ]
+}

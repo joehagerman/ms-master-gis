@@ -1,0 +1,82 @@
+{
+  "type": "Feature",
+  "stac_version": "1.0.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/projection/v1.1.0/schema.json"
+  ],
+  "id": "energy_nuclear_facilities",
+  "collection": "energy",
+  "bbox": [
+    -120.8556,
+    25.4339,
+    -70.8511,
+    46.4717
+  ],
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -120.8556,
+          25.4339
+        ],
+        [
+          -70.8511,
+          25.4339
+        ],
+        [
+          -70.8511,
+          46.4717
+        ],
+        [
+          -120.8556,
+          46.4717
+        ],
+        [
+          -120.8556,
+          25.4339
+        ]
+      ]
+    ]
+  },
+  "properties": {
+    "datetime": "2026-10-19T00:00:00Z",
+    "proj:epsg": 4326,
+    "feature_count": 54,
+    "grounding_tier": "authoritative_primary",
+    "visibility": "public_ok"
+  },
+  "assets": {
+    "geoparquet": {
+      "href": "../../../layers/geoparquet/energy_nuclear_facilities.parquet",
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ]
+    },
+    "geojson": {
+      "href": "../../../layers/geojson/energy_nuclear_facilities.geojson",
+      "type": "application/geo+json",
+      "roles": [
+        "data"
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collections/energy/collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "self",
+      "href": "./energy_nuclear_facilities.json",
+      "type": "application/geo+json"
+    }
+  ]
+}

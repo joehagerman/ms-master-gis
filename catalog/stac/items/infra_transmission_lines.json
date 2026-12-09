@@ -1,0 +1,82 @@
+{
+  "type": "Feature",
+  "stac_version": "1.0.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/projection/v1.1.0/schema.json"
+  ],
+  "id": "infra_transmission_lines",
+  "collection": "infra",
+  "bbox": [
+    -92.214611,
+    29.748203,
+    -87.053075,
+    35.681116
+  ],
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -92.214611,
+          29.748203
+        ],
+        [
+          -87.053075,
+          29.748203
+        ],
+        [
+          -87.053075,
+          35.681116
+        ],
+        [
+          -92.214611,
+          35.681116
+        ],
+        [
+          -92.214611,
+          29.748203
+        ]
+      ]
+    ]
+  },
+  "properties": {
+    "datetime": "2026-09-25T00:00:00Z",
+    "proj:epsg": 4326,
+    "feature_count": 2678,
+    "grounding_tier": "authoritative_primary",
+    "visibility": "public_ok"
+  },
+  "assets": {
+    "geoparquet": {
+      "href": "../../../layers/geoparquet/infra_transmission_lines.parquet",
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ]
+    },
+    "geojson": {
+      "href": "../../../layers/geojson/infra_transmission_lines.geojson",
+      "type": "application/geo+json",
+      "roles": [
+        "data"
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collections/infra/collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "self",
+      "href": "./infra_transmission_lines.json",
+      "type": "application/geo+json"
+    }
+  ]
+}

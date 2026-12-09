@@ -1,0 +1,43 @@
+{
+  "type": "Catalog",
+  "id": "ms-master-gis",
+  "stac_version": "1.0.0",
+  "description": "Mississippi Master GIS Cloud-Native Geospatial Catalog",
+  "links": [
+    {
+      "rel": "root",
+      "href": "./catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "self",
+      "href": "./catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "child",
+      "href": "./collections/benchmark/collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "child",
+      "href": "./collections/energy/collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "child",
+      "href": "./collections/geology/collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "child",
+      "href": "./collections/infra/collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "child",
+      "href": "./collections/weather/collection.json",
+      "type": "application/json"
+    }
+  ]
+}

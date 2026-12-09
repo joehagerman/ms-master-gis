@@ -1,0 +1,82 @@
+{
+  "type": "Feature",
+  "stac_version": "1.0.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/projection/v1.1.0/schema.json"
+  ],
+  "id": "weather_fern_states_counties",
+  "collection": "weather",
+  "bbox": [
+    -94.5,
+    30.17,
+    -80.85,
+    39.14
+  ],
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -94.5,
+          30.17
+        ],
+        [
+          -80.85,
+          30.17
+        ],
+        [
+          -80.85,
+          39.14
+        ],
+        [
+          -94.5,
+          39.14
+        ],
+        [
+          -94.5,
+          30.17
+        ]
+      ]
+    ]
+  },
+  "properties": {
+    "datetime": "2026-12-07T00:00:00Z",
+    "proj:epsg": 4326,
+    "feature_count": 35,
+    "grounding_tier": "referenced_secondary",
+    "visibility": "public_ok"
+  },
+  "assets": {
+    "geoparquet": {
+      "href": "../../../layers/geoparquet/weather_fern_states_counties.parquet",
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ]
+    },
+    "geojson": {
+      "href": "../../../layers/geojson/weather_fern_states_counties.geojson",
+      "type": "application/geo+json",
+      "roles": [
+        "data"
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collections/weather/collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "self",
+      "href": "./weather_fern_states_counties.json",
+      "type": "application/geo+json"
+    }
+  ]
+}

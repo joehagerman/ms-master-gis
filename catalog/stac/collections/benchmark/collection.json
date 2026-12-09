@@ -1,0 +1,54 @@
+{
+  "type": "Collection",
+  "id": "benchmark",
+  "stac_version": "1.0.0",
+  "description": "Mississippi Master GIS \u2014 benchmark layers",
+  "license": "proprietary",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -159.584811,
+          18.979146,
+          -68.525027,
+          64.311068
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2026-01-01T00:00:00Z",
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "self",
+      "href": "./collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "../../items/benchmark_oim_substations.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "../../items/benchmark_oim_transmission_lines.json",
+      "type": "application/geo+json"
+    }
+  ]
+}

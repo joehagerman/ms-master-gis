@@ -1,0 +1,82 @@
+{
+  "type": "Feature",
+  "stac_version": "1.0.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/projection/v1.1.0/schema.json"
+  ],
+  "id": "geology_exploration_fields",
+  "collection": "geology",
+  "bbox": [
+    -91.61814,
+    30.211698,
+    -88.202835,
+    34.487711
+  ],
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -91.61814,
+          30.211698
+        ],
+        [
+          -88.202835,
+          30.211698
+        ],
+        [
+          -88.202835,
+          34.487711
+        ],
+        [
+          -91.61814,
+          34.487711
+        ],
+        [
+          -91.61814,
+          30.211698
+        ]
+      ]
+    ]
+  },
+  "properties": {
+    "datetime": "2026-12-07T00:00:00Z",
+    "proj:epsg": 4326,
+    "feature_count": 1074,
+    "grounding_tier": "authoritative_primary",
+    "visibility": "public_ok"
+  },
+  "assets": {
+    "geoparquet": {
+      "href": "../../../layers/geoparquet/geology_exploration_fields.parquet",
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ]
+    },
+    "geojson": {
+      "href": "../../../layers/geojson/geology_exploration_fields.geojson",
+      "type": "application/geo+json",
+      "roles": [
+        "data"
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collections/geology/collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "self",
+      "href": "./geology_exploration_fields.json",
+      "type": "application/geo+json"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "type": "Collection",
+  "id": "weather",
+  "stac_version": "1.0.0",
+  "description": "Mississippi Master GIS \u2014 weather layers",
+  "license": "proprietary",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -95.5,
+          30.17,
+          -78.6569,
+          39.14
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2026-01-01T00:00:00Z",
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "self",
+      "href": "./collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "../../items/weather_fern_states_counties.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "../../items/weather_fern_mapped.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "../../items/weather_fern_outages_kml.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "../../items/weather_fern_outage_timeline.json",
+      "type": "application/geo+json"
+    }
+  ]
+}

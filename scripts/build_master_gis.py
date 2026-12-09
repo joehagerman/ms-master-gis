@@ -18,20 +18,19 @@ from shapely.geometry import Point
 from shapely import make_valid
 import duckdb
 
-OUT_DIR = "/var/www/master-gis"
-STAGING_DIR = os.path.join(OUT_DIR, "raw_staging")
-ARCHIVE_DIR = "/var/www/archive"
+OUT_DIR = os.environ.get("MASTER_GIS_DIR", os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+STAGING_DIR = os.environ.get("RAW_STAGING_DIR", os.path.join(OUT_DIR, "raw_staging"))
+ARCHIVE_DIR = os.environ.get("ARCHIVE_DIR", os.path.join(OUT_DIR, "archive"))
 GPKG_PATH = os.path.join(OUT_DIR, "master_gis.gpkg")
 DUCKDB_PATH = os.path.join(OUT_DIR, "master_gis.duckdb")
 BENCH_DIR = os.path.join(OUT_DIR, "comparison_benchmarks")
+WWW_DIR = os.environ.get("EC2_WWW_DIR", os.path.join(OUT_DIR, "projects"))
 INGESTED_AT = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
 def logical_path(path: str) -> str:
     return (
-        path.replace("/var/www/master-gis/raw_staging/", "local:")
-        .replace("/var/www/", "ec2:")
-        .replace("/Users/joehagerman/", "local:")
+        path.replace(STAGING_DIR + "/", "local:").replace(WWW_DIR + "/", "ec2:")
     )
 
 
@@ -178,7 +177,7 @@ def load_json_df(path: str) -> pd.DataFrame:
 
 
 def build_psc_dockets_index() -> pd.DataFrame:
-    base = "/var/www/jurisvolt/data/markdowns"
+    base = os.path.join(WWW_DIR, "jurisvolt/data/markdowns")
     rows = []
     if os.path.exists(base):
         for yr in sorted(os.listdir(base)):
@@ -233,12 +232,12 @@ def main():
     vector_layers = []
 
     vector_specs = [
-        ("infra_transmission_lines", "/var/www/ms-datacenter-tracker/data/grid_transmission_ms.geojson", "ms-datacenter-tracker", "HIFLD / MS Grid", "authoritative_primary", "geojson", None),
-        ("infra_substations", "/var/www/ms-datacenter-tracker/data/grid_substations_ms.geojson", "ms-datacenter-tracker", "HIFLD / OSM MS Substations", "authoritative_primary", "geojson", None),
-        ("infra_gas_pipelines", "/var/www/ms-datacenter-tracker/data/ms_gas_pipelines.geojson", "ms-datacenter-tracker", "EIA / MS Gas Pipelines", "authoritative_primary", "geojson", None),
-        ("energy_datacenters", "/var/www/ms-datacenter-tracker/data/datacenter_infrastructure_proximity.json", "ms-datacenter-tracker", "MS Data Center Tracker (Enriched)", "derived_calculated", "json_points", (("lat", "latitude"), ("lng", "lon", "longitude"))),
-        ("geology_salt_domes", "/var/www/ms-salt-dome-atlas/ms_salt_domes_construction_models.json", "ms-salt-dome-atlas", "MDEQ / MS Salt Dome Atlas", "authoritative_primary", "json_points", (("latitude", "lat"), ("longitude", "lng", "lon"))),
-        ("energy_nuclear_facilities", "/var/www/nlic/static/data/nuclear_facilities.json", "nlic", "DOE / NRC NLIC Observatory", "authoritative_primary", "json_points", (("lat", "latitude"), ("lng", "lon", "longitude"))),
+        ("infra_transmission_lines", os.path.join(WWW_DIR, "ms-datacenter-tracker/data/grid_transmission_ms.geojson"), "ms-datacenter-tracker", "HIFLD / MS Grid", "authoritative_primary", "geojson", None),
+        ("infra_substations", os.path.join(WWW_DIR, "ms-datacenter-tracker/data/grid_substations_ms.geojson"), "ms-datacenter-tracker", "HIFLD / OSM MS Substations", "authoritative_primary", "geojson", None),
+        ("infra_gas_pipelines", os.path.join(WWW_DIR, "ms-datacenter-tracker/data/ms_gas_pipelines.geojson"), "ms-datacenter-tracker", "EIA / MS Gas Pipelines", "authoritative_primary", "geojson", None),
+        ("energy_datacenters", os.path.join(WWW_DIR, "ms-datacenter-tracker/data/datacenter_infrastructure_proximity.json"), "ms-datacenter-tracker", "MS Data Center Tracker (Enriched)", "derived_calculated", "json_points", (("lat", "latitude"), ("lng", "lon", "longitude"))),
+        ("geology_salt_domes", os.path.join(WWW_DIR, "ms-salt-dome-atlas/ms_salt_domes_construction_models.json"), "ms-salt-dome-atlas", "MDEQ / MS Salt Dome Atlas", "authoritative_primary", "json_points", (("latitude", "lat"), ("longitude", "lng", "lon"))),
+        ("energy_nuclear_facilities", os.path.join(WWW_DIR, "nlic/static/data/nuclear_facilities.json"), "nlic", "DOE / NRC NLIC Observatory", "authoritative_primary", "json_points", (("lat", "latitude"), ("lng", "lon", "longitude"))),
         ("geology_exploration_fields", os.path.join(STAGING_DIR, "20260912_Exp_Fld_Shps/Exp_Fld_Shps.shp"), "local_mac", "MS Oil & Gas Board (2026-09-12)", "authoritative_primary", "shp", None),
         # wells_otherfields.shp is a strict superset of wells.shp (adds FieldName, CountyName, Descript, PermitDate, TD)
         ("geology_wells", os.path.join(STAGING_DIR, "20260912_wells_otherfields/wells_otherfields.shp"), "local_mac", "MS Oil & Gas Board (2026-09-12)", "authoritative_primary", "shp", None),
@@ -294,17 +293,17 @@ def main():
     # Reference tables
     ref_tables = {}
     ref_specs = [
-        ("ref_environmental_dossiers", "/var/www/ms-datacenter-tracker/data/environmental_dossiers.json", "ms-datacenter-tracker", "MS Data Center Tracker", "referenced_secondary", "json"),
-        ("ref_site_suitability_buffers", "/var/www/ms-datacenter-tracker/data/site_suitability_buffers.json", "ms-datacenter-tracker", "MS Data Center Tracker", "derived_calculated", "json"),
-        ("ref_nlic_counties", "/var/www/nlic/static/data/nlic_counties.json", "nlic", "DOE NLIC Observatory", "authoritative_primary", "json"),
-        ("ref_us_states", "/var/www/nlic/static/data/us_states.json", "nlic", "DOE NLIC Observatory", "authoritative_primary", "json"),
-        ("ref_nlic_proposals", "/var/www/nlic/static/data/proposals_index.json", "nlic", "DOE NLIC Observatory", "referenced_secondary", "json"),
-        ("ref_semp_data", "/var/www/semp-dashboard/semp_data.json", "semp-dashboard", "SEMP Energy Intelligence", "authoritative_primary", "semp"),
-        ("ref_semp_setup_report", "/var/www/semp-dashboard/setup_report.json", "semp-dashboard", "SEMP Energy Intelligence", "referenced_secondary", "semp"),
-        ("ref_semp_peer_groups", "/var/www/semp-dashboard/peer_groups.json", "semp-dashboard", "SEMP Energy Intelligence", "derived_calculated", "semp"),
-        ("ref_mda_acronyms", "/var/www/mda-assistant/optimized_MD/acronyms_and_abbreviations.csv", "mda-assistant", "MDA Assistant", "referenced_secondary", "csv"),
-        ("ref_mda_document_dates", "/var/www/mda-assistant/optimized_MD/document_dates_record.csv", "mda-assistant", "MDA Assistant", "referenced_secondary", "csv"),
-        ("ref_ms_county_populations_2020", "/var/www/mda-assistant/optimized_MD/mississippi.org/wp-content/uploads/2020-Census-MS-County-Populations.md", "mda-assistant", "US Census 2020 / MDA", "authoritative_primary", "md"),
+        ("ref_environmental_dossiers", os.path.join(WWW_DIR, "ms-datacenter-tracker/data/environmental_dossiers.json"), "ms-datacenter-tracker", "MS Data Center Tracker", "referenced_secondary", "json"),
+        ("ref_site_suitability_buffers", os.path.join(WWW_DIR, "ms-datacenter-tracker/data/site_suitability_buffers.json"), "ms-datacenter-tracker", "MS Data Center Tracker", "derived_calculated", "json"),
+        ("ref_nlic_counties", os.path.join(WWW_DIR, "nlic/static/data/nlic_counties.json"), "nlic", "DOE NLIC Observatory", "authoritative_primary", "json"),
+        ("ref_us_states", os.path.join(WWW_DIR, "nlic/static/data/us_states.json"), "nlic", "DOE NLIC Observatory", "authoritative_primary", "json"),
+        ("ref_nlic_proposals", os.path.join(WWW_DIR, "nlic/static/data/proposals_index.json"), "nlic", "DOE NLIC Observatory", "referenced_secondary", "json"),
+        ("ref_semp_data", os.path.join(WWW_DIR, "semp-dashboard/semp_data.json"), "semp-dashboard", "SEMP Energy Intelligence", "authoritative_primary", "semp"),
+        ("ref_semp_setup_report", os.path.join(WWW_DIR, "semp-dashboard/setup_report.json"), "semp-dashboard", "SEMP Energy Intelligence", "referenced_secondary", "semp"),
+        ("ref_semp_peer_groups", os.path.join(WWW_DIR, "semp-dashboard/peer_groups.json"), "semp-dashboard", "SEMP Energy Intelligence", "derived_calculated", "semp"),
+        ("ref_mda_acronyms", os.path.join(WWW_DIR, "mda-assistant/optimized_MD/acronyms_and_abbreviations.csv"), "mda-assistant", "MDA Assistant", "referenced_secondary", "csv"),
+        ("ref_mda_document_dates", os.path.join(WWW_DIR, "mda-assistant/optimized_MD/document_dates_record.csv"), "mda-assistant", "MDA Assistant", "referenced_secondary", "csv"),
+        ("ref_ms_county_populations_2020", os.path.join(WWW_DIR, "mda-assistant/optimized_MD/mississippi.org/wp-content/uploads/2020-Census-MS-County-Populations.md"), "mda-assistant", "US Census 2020 / MDA", "authoritative_primary", "md"),
     ]
     for tname, path, proj, auth, tier, ftype in ref_specs:
         if not os.path.exists(path):

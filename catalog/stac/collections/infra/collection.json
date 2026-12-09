@@ -1,0 +1,64 @@
+{
+  "type": "Collection",
+  "id": "infra",
+  "stac_version": "1.0.0",
+  "description": "Mississippi Master GIS \u2014 infra layers",
+  "license": "proprietary",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.581211,
+          27.529269,
+          -82.563303,
+          38.36087
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2026-01-01T00:00:00Z",
+          null
+        ]
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "self",
+      "href": "./collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "../../items/infra_transmission_lines.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "../../items/infra_substations.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "../../items/infra_gas_pipelines.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "../../items/infra_port_claiborne.json",
+      "type": "application/geo+json"
+    }
+  ]
+}

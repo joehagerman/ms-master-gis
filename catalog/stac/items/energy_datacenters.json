@@ -1,0 +1,82 @@
+{
+  "type": "Feature",
+  "stac_version": "1.0.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/projection/v1.1.0/schema.json"
+  ],
+  "id": "energy_datacenters",
+  "collection": "energy",
+  "bbox": [
+    -91.4032,
+    30.3629,
+    -88.7034,
+    34.9919
+  ],
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -91.4032,
+          30.3629
+        ],
+        [
+          -88.7034,
+          30.3629
+        ],
+        [
+          -88.7034,
+          34.9919
+        ],
+        [
+          -91.4032,
+          34.9919
+        ],
+        [
+          -91.4032,
+          30.3629
+        ]
+      ]
+    ]
+  },
+  "properties": {
+    "datetime": "2026-10-16T00:00:00Z",
+    "proj:epsg": 4326,
+    "feature_count": 24,
+    "grounding_tier": "derived_calculated",
+    "visibility": "private_internal"
+  },
+  "assets": {
+    "geoparquet": {
+      "href": "../../../layers/geoparquet/energy_datacenters.parquet",
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ]
+    },
+    "geojson": {
+      "href": "../../../layers/geojson/energy_datacenters.geojson",
+      "type": "application/geo+json",
+      "roles": [
+        "data"
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collections/energy/collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "self",
+      "href": "./energy_datacenters.json",
+      "type": "application/geo+json"
+    }
+  ]
+}

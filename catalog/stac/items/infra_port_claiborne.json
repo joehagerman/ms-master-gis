@@ -1,0 +1,82 @@
+{
+  "type": "Feature",
+  "stac_version": "1.0.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/projection/v1.1.0/schema.json"
+  ],
+  "id": "infra_port_claiborne",
+  "collection": "infra",
+  "bbox": [
+    -91.087952,
+    31.985099,
+    -91.065847,
+    32.004248
+  ],
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -91.087952,
+          31.985099
+        ],
+        [
+          -91.065847,
+          31.985099
+        ],
+        [
+          -91.065847,
+          32.004248
+        ],
+        [
+          -91.087952,
+          32.004248
+        ],
+        [
+          -91.087952,
+          31.985099
+        ]
+      ]
+    ]
+  },
+  "properties": {
+    "datetime": "2026-12-07T00:00:00Z",
+    "proj:epsg": 4326,
+    "feature_count": 1,
+    "grounding_tier": "referenced_secondary",
+    "visibility": "public_ok"
+  },
+  "assets": {
+    "geoparquet": {
+      "href": "../../../layers/geoparquet/infra_port_claiborne.parquet",
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ]
+    },
+    "geojson": {
+      "href": "../../../layers/geojson/infra_port_claiborne.geojson",
+      "type": "application/geo+json",
+      "roles": [
+        "data"
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collections/infra/collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "self",
+      "href": "./infra_port_claiborne.json",
+      "type": "application/geo+json"
+    }
+  ]
+}

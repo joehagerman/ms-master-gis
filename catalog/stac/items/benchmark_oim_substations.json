@@ -1,0 +1,75 @@
+{
+  "type": "Feature",
+  "stac_version": "1.0.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/projection/v1.1.0/schema.json"
+  ],
+  "id": "benchmark_oim_substations",
+  "collection": "benchmark",
+  "bbox": [
+    -159.584811,
+    18.979146,
+    -68.525027,
+    64.311068
+  ],
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -159.584811,
+          18.979146
+        ],
+        [
+          -68.525027,
+          18.979146
+        ],
+        [
+          -68.525027,
+          64.311068
+        ],
+        [
+          -159.584811,
+          64.311068
+        ],
+        [
+          -159.584811,
+          18.979146
+        ]
+      ]
+    ]
+  },
+  "properties": {
+    "datetime": "2026-12-07T00:00:00Z",
+    "proj:epsg": 4326,
+    "feature_count": 8384,
+    "grounding_tier": "referenced_secondary",
+    "visibility": "public_ok"
+  },
+  "assets": {
+    "geoparquet": {
+      "href": "../../../layers/geoparquet/benchmark_oim_substations.parquet",
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collections/benchmark/collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "self",
+      "href": "./benchmark_oim_substations.json",
+      "type": "application/geo+json"
+    }
+  ]
+}

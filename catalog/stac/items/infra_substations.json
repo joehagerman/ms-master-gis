@@ -1,0 +1,82 @@
+{
+  "type": "Feature",
+  "stac_version": "1.0.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/projection/v1.1.0/schema.json"
+  ],
+  "id": "infra_substations",
+  "collection": "infra",
+  "bbox": [
+    -91.892133,
+    29.913364,
+    -88.002299,
+    35.260262
+  ],
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -91.892133,
+          29.913364
+        ],
+        [
+          -88.002299,
+          29.913364
+        ],
+        [
+          -88.002299,
+          35.260262
+        ],
+        [
+          -91.892133,
+          35.260262
+        ],
+        [
+          -91.892133,
+          29.913364
+        ]
+      ]
+    ]
+  },
+  "properties": {
+    "datetime": "2026-09-25T00:00:00Z",
+    "proj:epsg": 4326,
+    "feature_count": 220,
+    "grounding_tier": "authoritative_primary",
+    "visibility": "public_ok"
+  },
+  "assets": {
+    "geoparquet": {
+      "href": "../../../layers/geoparquet/infra_substations.parquet",
+      "type": "application/vnd.apache.parquet",
+      "roles": [
+        "data"
+      ]
+    },
+    "geojson": {
+      "href": "../../../layers/geojson/infra_substations.geojson",
+      "type": "application/geo+json",
+      "roles": [
+        "data"
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "collection",
+      "href": "../collections/infra/collection.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "self",
+      "href": "./infra_substations.json",
+      "type": "application/geo+json"
+    }
+  ]
+}
