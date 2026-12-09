@@ -33,11 +33,14 @@ jobs:
           python3 -m pip install --upgrade pip
           pip install duckdb geopandas pyarrow shapely
 
-      - name: Generate core dense PMTiles
+      - name: Build and upload 4 core Mississippi PMTiles
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
+          TAG="${{ github.event.release.tag_name || github.event.inputs.tag }}"
           mkdir -p /tmp/pmtiles
           python3 - << 'EOF'
-          import subprocess, geopandas as gpd
+          import os, subprocess, geopandas as gpd
           layers = [
               "geology_wells",
               "infra_transmission_lines",
@@ -46,40 +49,46 @@ jobs:
           ]
           for lyr in layers:
               gdf = gpd.read_parquet(f"layers/geoparquet/{lyr}.parquet")
-              gj = f"/tmp/{lyr}.geojson"
-              gdf.to_file(gj, driver="GeoJSON")
+              gjl = f"/tmp/{lyr}.geojsonl"
+              gdf.to_file(gjl, driver="GeoJSONSeq")
+              del gdf
               subprocess.run([
                   "tippecanoe", "-o", f"/tmp/pmtiles/{lyr}.pmtiles",
-                  f"--layer={lyr}", "-zg", "--drop-densest-as-needed",
-                  "--extend-zooms-if-still-dropping", "--force", gj
+                  f"--layer={lyr}", "-P", "-zg", "--drop-densest-as-needed",
+                  "--extend-zooms-if-still-dropping", "--force", gjl
               ], check=True)
+              os.remove(gjl)
           EOF
-
-      - name: Generate regional_southeast_infra.pmtiles from Release asset
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          TAG="${{ github.event.release.tag_name || github.event.inputs.tag }}"
-          gh release download "$TAG" -p "regional_southeast_infra_geoparquet.zip" -D /tmp/reg
-          unzip -o /tmp/reg/regional_southeast_infra_geoparquet.zip -d /tmp/reg
-          python3 - << 'EOF'
-          import glob, subprocess, geopandas as gpd
-          gjs = []
-          for pq in sorted(glob.glob("/tmp/reg/*_infra.parquet")):
-              st = pq.split("/")[-1].replace(".parquet", "")
-              gj = f"/tmp/reg/{st}.geojson"
-              gpd.read_parquet(pq).to_file(gj, driver="GeoJSON")
-              gjs.append(gj)
-          subprocess.run([
-              "tippecanoe", "-o", "/tmp/pmtiles/regional_southeast_infra.pmtiles",
-              "--layer=regional_southeast_infra", "-zg", "--drop-densest-as-needed",
-              "--extend-zooms-if-still-dropping", "--force", *gjs
-          ], check=True)
-          EOF
-
-      - name: Upload PMTiles to Release
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          TAG="${{ github.event.release.tag_name || github.event.inputs.tag }}"
           gh release upload "$TAG" /tmp/pmtiles/*.pmtiles --clobber
+          rm -f /tmp/pmtiles/*.pmtiles
+
+      - name: Build and upload per-state regional PMTiles
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="${{ github.event.release.tag_name || github.event.inputs.tag }}"
+          mkdir -p /tmp/reg /tmp/pmtiles
+          gh release download "$TAG" -p "regional_southeast_infra_geoparquet.zip" -D /tmp/reg
+          for st in GA SC TN KY LA AR; do
+            st_lower=$(echo "$st" | tr '[:upper:]' '[:lower:]')
+            unzip -o -j /tmp/reg/regional_southeast_infra_geoparquet.zip "${st}_infra.parquet" -d /tmp/reg
+            python3 - << EOF
+          import os, subprocess, geopandas as gpd
+          pq = "/tmp/reg/${st}_infra.parquet"
+          gjl = "/tmp/reg/${st}_infra.geojsonl"
+          pm = "/tmp/pmtiles/regional_${st_lower}_infra.pmtiles"
+          gdf = gpd.read_parquet(pq)
+          gdf.to_file(gjl, driver="GeoJSONSeq")
+          del gdf
+          os.remove(pq)
+          subprocess.run([
+              "tippecanoe", "-o", pm,
+              "--layer=regional_${st_lower}_infra", "-P", "-zg", "--drop-densest-as-needed",
+              "--extend-zooms-if-still-dropping", "--force", gjl
+          ], check=True)
+          os.remove(gjl)
+          EOF
+            gh release upload "$TAG" "/tmp/pmtiles/regional_${st_lower}_infra.pmtiles" --clobber
+            rm -f "/tmp/pmtiles/regional_${st_lower}_infra.pmtiles"
+          done
+          rm -rf /tmp/reg
